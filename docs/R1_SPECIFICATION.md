@@ -1,4 +1,4 @@
-# R1 SPECIFICATION — PLATFORM FOUNDATION
+# R10 SPECIFICATION — PLATFORM FOUNDATION
 
 ## Objective
 Deliver the secure, multilingual, multi-currency-ready foundation for the Cloud ERP. R1 must not attempt to implement the full accounting, sales, purchasing or inventory workflows.
